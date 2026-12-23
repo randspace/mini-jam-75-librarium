@@ -697,7 +697,7 @@ GameObject:
   - component: {fileID: 962928827}
   - component: {fileID: 962928826}
   m_Layer: 5
-  m_Name: Andra GitHub Button
+  m_Name: randspace0 GitHub Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2285,7 +2285,7 @@ GameObject:
   - component: {fileID: 2023263329}
   - component: {fileID: 2023263328}
   m_Layer: 5
-  m_Name: Andra Title Text
+  m_Name: randspace0 Title Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2342,7 +2342,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: '[Programmer] Andra Antariksa'
+  m_Text: '[Programmer] randspace0'
 --- !u!222 &2023263329
 CanvasRenderer:
   m_ObjectHideFlags: 0
